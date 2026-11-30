@@ -46,7 +46,13 @@ A limited, independently funded pilot could be considered following appropriate 
 
 ## Executive Interpretation
 
-*To be finalized following independent formulation and review.*
+Despite revenue growth from €50 million to €52 million, the hospital's profitability and operating efficiency deteriorated, as reflected in declining gross profit and EBIT margins.
+
+Liquidity weakened, while increasing financial leverage and declining interest coverage indicate growing financial risk, although the hospital remains above the critical interest coverage threshold of 3.0.
+
+Given these financial pressures and the projected negative ROI of −44.6% for the proposed clinical AI system, immediate hospital-wide implementation is not financially justified.
+
+Instead, a limited, independently funded pilot should be considered to evaluate clinical safety, technical feasibility, and workflow integration before making further investment decisions.
 
 ## Conclusion
 
