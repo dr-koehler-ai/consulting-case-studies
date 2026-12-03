@@ -289,11 +289,3 @@ Access to fresh, locally sourced cheese is valuable because customers perceive f
 
 
 I recommend piloting the national cheese supplier before committing to a company-wide transition. Switching suppliers could generate annual procurement savings of $1 million, representing a 20% reduction, with a preliminary simple payback period of two years. However, uncertainty remains regarding supplier reliability, product quality and potential revenue losses. A pilot in selected restaurants, subject to contractual and safe-storage feasibility, would allow Slice House to assess customer acceptance, operational feasibility and supplier performance before committing to the $2 million infrastructure investment.
-
-```mermaid
-flowchart TD
-    A[Pilot the national supplier] --> B[Financial upside: 1 million USD annual gross savings]
-    A --> C[Risk control: quality and delivery reliability]
-    A --> D[Next step: selected restaurants and clear KPIs]
-    D --> E[Review results before committing to chain-wide investment]
-*Prepared as an educational case summary based on the December 2, 2026 training conversation. No actual client data or external course materials are reproduced. The additional sensitivity and storage calculations are worked practice extensions. Mermaid charts are editable text and require a compatible renderer.*
